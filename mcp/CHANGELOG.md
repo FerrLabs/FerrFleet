@@ -4,6 +4,12 @@ All notable changes to `ferrfleet-mcp` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [10.25.3] - 2026-12-04
+
+### Bug Fixes
+
+- fix(deps): update dependency @ferrlabs/mcp-core to ^10.17.5 (#79)
+
 ## [10.25.2] - 2026-11-29
 
 ### Bug Fixes
