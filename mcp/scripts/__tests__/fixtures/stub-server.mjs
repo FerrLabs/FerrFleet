@@ -36,7 +36,9 @@ process.stdin.on('data', (chunk) => {
       continue;
     }
     if (msg.method === 'silent') continue;
-    const result = handlers[msg.method]?.(msg.params);
+    const result = Object.hasOwn(handlers, msg.method)
+      ? handlers[msg.method](msg.params)
+      : undefined;
     process.stdout.write(`${JSON.stringify({ jsonrpc: '2.0', id: msg.id, result })}\n`);
   }
 });

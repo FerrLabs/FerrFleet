@@ -1,12 +1,12 @@
 import { z } from 'zod';
 import { apiRequest } from '@ferrlabs/mcp-core';
 
-export const FLEET_API_URL = process.env.FERRFLEET_API_URL ?? 'https://api.ferrfleet.com';
+const FLEET_API_URL = process.env.FERRFLEET_API_URL ?? 'https://api.ferrfleet.com';
 
 const API_VERSION_HEADER = 'x-ferrfleet-api-version';
 const ORG_HEADER = 'x-ferrfleet-org';
 
-export const FLEET_API_VERSION = process.env.FERRFLEET_API_VERSION ?? '2026-08-04';
+const FLEET_API_VERSION = process.env.FERRFLEET_API_VERSION ?? '2026-08-04';
 
 export const orgIdSchema = z
   .guid()

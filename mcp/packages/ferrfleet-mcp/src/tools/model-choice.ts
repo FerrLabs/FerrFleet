@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const EFFORT_LEVELS = ['low', 'medium', 'high', 'xhigh', 'max'] as const;
+const EFFORT_LEVELS = ['low', 'medium', 'high', 'xhigh', 'max'] as const;
 
 const MODEL_ALIASES = ['opus', 'sonnet', 'haiku'] as const;
 const PINNED_MODEL_PATTERN = /^claude-[a-z0-9][a-z0-9.-]*$/;
